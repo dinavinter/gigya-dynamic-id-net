@@ -204,7 +204,7 @@ namespace DSStore.GigyaApi
         }
 
         public static GigyaCreds Test =
-            new GigyaCreds("", "");
+            new GigyaCreds(System.Environment.GetEnvironmentVariable("GIGYA_APP_KEY") ?? "", "");
 
 
         public Request.HttpGetRequest Apply(Request.HttpGetRequest request)

@@ -33,7 +33,6 @@ import withBasePath from "../publicPath";
 
 const configuration = {
   client_id: GigyaOidcClient.ClientId,
-  client_secret: GigyaOidcClient.ClientSecret,
   redirect_uri:withBasePath('authentication/callback'),
   response_type: 'code',
   post_logout_redirect_uri: withBasePath(''),

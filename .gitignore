@@ -196,3 +196,6 @@ project.lock.json
 
 node_modules
 **/wwwroot/**/*
+
+.env
+.env.*
